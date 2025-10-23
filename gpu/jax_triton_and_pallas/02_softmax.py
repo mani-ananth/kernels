@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 '''Softmax using JAX Pallas and JAX Triton.'''
 
-import timeit
 import tabulate
 
 import jax
